@@ -1,10 +1,10 @@
 # Offline Reproduction Guide
 
-This guide explains how to reproduce and verify all packaged tables, statistical aggregates, and figures for the AAAI-27 paper *Equal Cost Is Not Equal Search: Rethinking Acceptance and Replanning Order in Large Neighborhood Search for Multi-Agent Path Finding* without recompiling C++ solvers.
+This guide covers offline verification of the historical archives supplied with the AAAI-27 paper *Equal Cost Is Not Equal Search: Rethinking Acceptance and Replanning Order in Large Neighborhood Search for Multi-Agent Path Finding*. The packaged archive can be analyzed without recompiling the C++ solvers.
 
 ## Paper Headline vs. Packaged Verification Contrasts
 
-- **AAAI-27 Camera-Ready Primary Headline (`MESA-Tie`, zero hyperparameters):** Across all 33 official MovingAI maps and 5 solver configurations (`4,075` shared-start pairs at N*), `MESA-Tie` achieves a **6.92%** delay reduction (`97.5% CI [4.34, 9.86]%`, median `-424` units) over stock baseline and **6.86%** (`[4.48, 9.75]%`) over complete-strict (`0.00% [-0.22, 0.07]%`). *Provenance note:* Camera-ready Studies A, D, E, and S5 run on the exact C++ solver hooks shipped in `Source_Code/src/` and `patches/tackle-mesa.patch` (see `docs/SOLVER_RERUN.md`), whereas Studies B (`Novel-window128`/`Thin05`), C (path-identity tracing), and F (reservation probes) used separate experimental runtime extensions and probe workers not shipped here. Raw run logs for Studies A–F & S5 are maintained separately from the packaged historical archive in `Data/`.
+- **Camera-ready primary comparison (`MESA-Tie`):** The paper reports a **6.92%** delay reduction versus stock and **6.86%** versus complete-strict on 4,075 shared-start pairs per comparison. The repository includes the core implementation. Study-specific A–F/S5 run records, runtime extensions, probe workers and associated analysis inputs are maintained separately from this historical archive.
 - **Automated Offline Verification (`Source_Code/reproduce.py` & `scripts/verify_outputs.py`):** Recomputes and verifies all archived experimental bundles in `Data/` against `Data/Expected_Outputs/`, including:
   - `headline_tie_ts_vs_stock` (`MESA-TS` across all 33 maps, `4,105` shared-start pairs): **11.85%** (`95% CI [8.62, 15.63]%`).
   - `ladder_2_tie_random_vs_complete_strict` (`MESA-Tie` 4-map ablation ladder, `1,000` pairs): **12.34%**.

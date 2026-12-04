@@ -1,0 +1,41 @@
+# Canonical output of regen_table1.py (cite THESE numbers in the paper)
+# invocation: python3 regen_table1.py runlevel_all.csv.gz A_allarms.json --arm rr5_v5 --strata dev,untouched,all
+# generated 2026-07-17 from runlevel_all.csv.gz (146,660 rows) + A_allarms.json
+
+arm = rr5_v5 (MESA-Band5) vs original; B_table=2000, B_margin=5000, seed base=20260716 (per-output substreams, order-independent)
+
+-- per-host (all 33 official maps) --
+Host              median l           95% CI (l)     bt          CI (bt)      impr
+MAPF-LNS2           -10.43 [  -14.41,   -6.73]   9.9% [  6.5, 13.4]%   57/57  
+BALANCE             -10.83 [  -14.44,   -7.66]  10.3% [  7.4, 13.4]%   57/57  
+ADDRESS             -10.12 [  -13.76,   -6.95]   9.6% [  6.7, 12.9]%   53/57  
+TACKLE              -10.00 [  -15.10,   -7.19]   9.5% [  6.9, 14.0]%   55/57  
+MAPF-LNS (ALNS)      -8.78 [  -13.02,   -6.52]   8.4% [  6.3, 12.2]%   56/57  
+
+-- strata (pooled across the 5 hosts) --
+Stratum           maps  cells  median l           95% CI (l)     bt          CI (bt)      impr
+dev                 11    130     -8.09 [  -12.18,   -5.72]   7.8% [  5.6, 11.5]%  128/130 
+untouched           22    155    -12.90 [  -18.89,   -7.69]  12.1% [  7.4, 17.2]%  150/155 
+all                 33    285    -10.04 [  -13.78,   -7.33]   9.6% [  7.1, 12.9]%  278/285 
+
+non-inferiority (3% margin): 278/285 = 97.5%; map-clustered one-sided 95% lower bound = 95.6% (B=5000)
+
+# --- reference run: --arm full (MESA-Auto), same seeding scheme ---
+
+arm = full (MESA-Auto) vs original; B_table=2000, B_margin=5000, seed base=20260716 (per-output substreams, order-independent)
+
+-- per-host (all 33 official maps) --
+Host              median l           95% CI (l)     bt          CI (bt)      impr
+MAPF-LNS2            -9.77 [  -13.87,   -6.64]   9.3% [  6.4, 12.9]%   56/57  
+BALANCE              -9.80 [  -13.64,   -7.48]   9.3% [  7.2, 12.8]%   56/57  
+ADDRESS              -8.99 [  -13.14,   -6.20]   8.6% [  6.0, 12.3]%   52/57  
+TACKLE               -8.67 [  -13.72,   -6.17]   8.3% [  6.0, 12.8]%   54/57  
+MAPF-LNS (ALNS)      -8.20 [  -11.93,   -5.70]   7.9% [  5.5, 11.2]%   57/57  
+
+-- strata (pooled across the 5 hosts) --
+Stratum           maps  cells  median l           95% CI (l)     bt          CI (bt)      impr
+dev                 11    130     -7.08 [  -10.75,   -4.96]   6.8% [  4.8, 10.2]%  126/130 
+untouched           22    155    -12.21 [  -17.60,   -7.42]  11.5% [  7.2, 16.1]%  149/155 
+all                 33    285     -9.19 [  -12.67,   -6.68]   8.8% [  6.5, 11.9]%  275/285 
+
+non-inferiority (3% margin): 274/285 = 96.1%; map-clustered one-sided 95% lower bound = 93.3% (B=5000)

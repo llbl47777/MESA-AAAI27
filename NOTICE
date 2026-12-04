@@ -1,0 +1,37 @@
+# Third-party code and data provenance
+
+This repository evaluates MESA inside four MAPF-LNS codebases. The solver trees
+are not original MESA code and are not covered by the top-level MIT license.
+MESA changes are environment-gated additions; upstream authors and licenses
+remain in force.
+
+| Directory | Upstream source | Local status | License |
+|---|---|---|---|
+| `Source_Code/src/lns2` | [MAPF-LNS2](https://github.com/Jiaoyang-Li/MAPF-LNS2) | evaluated snapshot plus MESA changes | USC research/non-profit license retained in the tree |
+| `Source_Code/src/balance` | [BALANCE / anytime-mapf](https://github.com/thomyphan/anytime-mapf) | evaluated snapshot plus MESA changes | USC research license retained in the tree |
+| `Source_Code/src/address` | [ADDRESS](https://github.com/JimyZ13/ADDRESS) | evaluated snapshot plus MESA changes | USC research license retained in the tree |
+| `Source_Code/patches/tackle-mesa.patch` | [TACKLE](https://github.com/thomyphan/counterfactual-mapf-lns) | patch against pinned commit `02f091a3d3d4124c81bed2e0c173bba38fa43bf4` | no upstream license was present; the upstream tree is not redistributed |
+
+The first three evaluated snapshots are identified by source and binary
+digests because their original vendoring step did not record an upstream
+commit. TACKLE is fetched from its owner at the pinned commit and patched
+locally. PIBT/PPS/winPIBT files retain their original author notices; Eigen is
+an external build dependency.
+
+## Benchmark data
+
+`Data/Benchmarks/` contains the 33-map, 825-scenario subset of the public
+[Moving AI MAPF benchmark](https://movingai.com/benchmarks/mapf.html) used by
+the paper. The corresponding benchmark citation is Stern et al. (2019), with
+map provenance also described by Sturtevant (2012). The generated-map suite is
+created by the included scripts and frozen manifest. The authors claim no
+ownership over third-party benchmark instances; their original terms and
+attribution remain applicable.
+
+## Restrictions
+
+The USC licenses permit educational, research, and non-profit use subject to
+their notices; commercial use requires separate permission. TACKLE has no known
+redistribution grant, so `Source_Code/setup/01_fetch_tackle.sh` obtains it from
+the upstream owner. No statement in this artifact claims authorship of an
+upstream solver or benchmark.

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Equal Cost Is Not Equal Search: Rethinking Acceptance and Replanning Order in Large Neighborhood Search for Multi-Agent Path Finding"
+message: "If you use MESA or this artifact in your research, please cite the AAAI-27 paper below."
+type: software
+repository-code: "https://github.com/llbl47777/MESA-AAAI27"
+authors:
+  - family-names: Zhang
+    given-names: Xiaochuan
+  - family-names: Kong
+    given-names: Shufeng
+  - family-names: Liu
+    given-names: Caihua
+keywords:
+  - multi-agent path finding
+  - MAPF
+  - large neighborhood search
+  - LNS
+  - tie acceptance
+  - Thompson sampling
+  - AAAI-27
+# Mixed license: original MESA code is MIT; vendored host solvers in Source_Code/src/
+# remain under USC non-commercial academic licenses (see LICENSE and NOTICE).
+preferred-citation:
+  type: conference-paper
+  title: "Equal Cost Is Not Equal Search: Rethinking Acceptance and Replanning Order in Large Neighborhood Search for Multi-Agent Path Finding"
+  authors:
+    - family-names: Zhang
+      given-names: Xiaochuan
+    - family-names: Kong
+      given-names: Shufeng
+    - family-names: Liu
+      given-names: Caihua
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027

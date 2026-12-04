@@ -1,0 +1,6 @@
+sota,p0_expected,p0_ok,p0_fail,p0_missing,search_expected,search_ok,search_fail,search_missing
+address,925,921,4,0,4375,4363,12,0
+balance,925,923,2,0,4375,4369,6,0
+lns2,925,924,1,0,4375,4372,3,0
+tackle,925,921,4,0,7175,7163,12,0
+tackle_alns,925,916,9,0,4375,4348,27,0

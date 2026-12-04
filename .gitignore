@@ -1,0 +1,51 @@
+# OS & editor junk
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Upstream TACKLE (patch-only: NEVER commit cloned upstream TACKLE source)
+Source_Code/src/tackle/
+
+# Materialized data & reproduction outputs
+Data/materialized/
+Data/.materialized.tmp-*
+Data/.materialized.old-*
+Reproduced/
+
+# Benchmark downloads & fresh solver run outputs
+Source_Code/data/
+Source_Code/results/
+Source_Code/smoke_results/
+Source_Code/hpc_runs*/
+Source_Code/followup_runs*/
+Source_Code/logs/
+
+# C++ / CMake build artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+Source_Code/src/lns2/lns
+Source_Code/src/balance/balance
+Source_Code/src/address/address
+Source_Code/src/tackle/tackle

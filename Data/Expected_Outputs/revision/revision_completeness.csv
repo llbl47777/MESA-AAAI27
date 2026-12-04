@@ -1,0 +1,12 @@
+metric,value,detail
+expected_p0,4625,
+observed_p0,4625,
+expected_main,24675,
+observed_main,24675,
+missing_p0,0,[]
+missing_main_unexplained,0,[]
+main_expected_skip_due_p0,0,
+p0_hash_mismatches,0,[]
+p0_key_inconsistent_hash,0,
+identity_mismatches,0,[]
+fatal_count,0,

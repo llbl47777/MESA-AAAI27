@@ -1,0 +1,2 @@
+# Preserve the bytes of distributed source snapshots and the frozen patch.
+* -text

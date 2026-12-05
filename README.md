@@ -10,6 +10,8 @@ Official code and data repository for the AAAI-27 Main Technical Track paper:
 > **Equal Cost Is Not Equal Search: Rethinking Acceptance and Replanning Order in Large Neighborhood Search for Multi-Agent Path Finding**  
 > Xiaochuan Zhang, Shufeng Kong, Caihua Liu
 
+**[Technical Supplement (PDF)](https://github.com/llbl47777/MESA-AAAI27/releases/download/supp-v4/MESA_AAAI27_Technical_Supplement_Final.pdf)**
+
 ---
 
 ## Overview
